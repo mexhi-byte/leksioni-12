@@ -1,0 +1,73 @@
+/* Load a custom font from a file */
+@font-face {
+  font-family: "Fake Identity"; /* Name of the custom font */
+  src: url("fonts/FakeIdentity.ttf"); /* Path to the font file */
+}
+
+/* Style for h1 headings */
+h1 {
+  color: green; /* Set text color to green */
+  letter-spacing: 20px; /* Space between letters */
+  word-spacing: 20px; /* Space between words */
+  font-family: "Fake Identity"; /* Use the custom font */
+}
+
+/* First paragraph styling */
+p {
+  text-indent: 50px; /* Indent the first line */
+  text-align: center; /* Center the text */
+  writing-mode: vertical-lr; /* Make text vertical (left to right) */
+}
+
+/* h2 heading styling */
+h2 {
+  text-decoration: overline; /* Line above the text */
+}
+
+/* h3 heading styling */
+h3 {
+  text-decoration: line-through; /* Strike-through text */
+}
+
+/* h4 heading styling */
+h4 {
+  text-decoration: underline; /* Underline text */
+}
+
+/* Second paragraph styling (overrides earlier font if same selector) */
+p {
+  font-family: "Times New Roman", Times, serif; /* Set fallback fonts */
+}
+
+/* Class selector with high priority */
+.myElement {
+  color: blue !important; /* Forces text color to blue (overrides others) */
+}
+
+/* Normal text styling */
+#normalText {
+  font-style: normal; /* Normal (non-italic) text */
+  font-weight: normal; /* Normal thickness */
+}
+
+/* Italic and bold text */
+#italicText {
+  font-style: italic; /* Italic text */
+  font-weight: bold; /* Bold text */
+}
+
+/* Oblique and very bold text */
+#obliqueText {
+  font-style: oblique; /* Slanted text (similar to italic) */
+  font-weight: 900; /* Very thick (extra bold) text */
+}
+
+/* Third paragraph styling (overrides previous p rules if same properties) */
+p {
+  font-size: 60px; /* Large text size */
+}
+
+/* Second h2 rule (overrides previous if conflict) */
+h2 {
+  font-size: 40px; /* Set font size */
+}
